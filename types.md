@@ -1,0 +1,6 @@
+- ```[u]int8```
+- ```[le|be][u]int16```
+- ```[le|be][u]int32```
+- ```[le|be]float32```
+- ```[le|be]float64```
+- ```bytes(count)```
