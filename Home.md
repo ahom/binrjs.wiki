@@ -10,7 +10,7 @@
 * The **value** returned by the generator.
 * OR all the **read operations** performed by the generator as a tree.
 
-## [>> Dig into the binr API](binr_api)
+## [>> Dig into the binr API](binr-API)
 
 ## Simple Example to get you started
 
